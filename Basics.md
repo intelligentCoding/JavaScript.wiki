@@ -94,3 +94,4 @@ if (23 === "23") {
 ```
 ## Boolean Logic Switch Statments
 ![](http://i68.tinypic.com/2582ueu.jpg)
+![](http://i63.tinypic.com/72exx2.jpg)
