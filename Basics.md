@@ -143,3 +143,15 @@ yearsUntilRetirement('John', 1990);
 yearsUntilRetirement('Mike', 1969);
 yearsUntilRetirement('Mary', 1948);
 ```
+### Function vs Expressions:
+Function produces an immediate product while functions don't. 
+```javascript
+//Expressions
+3 + 4;
+var x = 3;
+
+//statements
+if (x === 5) {
+    //do soemthing
+```
+
