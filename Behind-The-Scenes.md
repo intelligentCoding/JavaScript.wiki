@@ -1,0 +1,4 @@
+JavaScript is always hosted on an environment, mostly it is browser like Chrome. The host has the JavaScript engine that executes JavaScript code. They are many different types of engine like Google V8 engine that is used in Google Chrome. There also others like Spider money and JavaScript core. 
+First thing that happens inside the engine is that our code is parse by a parser, that basically reads our code line by line and checks if the syntax of the code we have given is correct. If we make some mistake it throws an error and stop execution. If everything is correct then the parser produced a data structure know as **Abstract Syntax Tree** which then translated into Mechine Code. This code is no longer JavaScript code but the code or set of instruction that can be executed by computer processor. It is only when our code is converted to mechine code actually runs and does it's work. 
+![](http://i65.tinypic.com/2lmtn9u.jpg)
+ 
