@@ -32,3 +32,32 @@ JavaScript coverts data types on the go. For example in the above code when we p
 console.log(age + age);
 ```
 It will treat age as an integar and print out will be 66.
+
+In JavaScript we can make two or more variables at a time and we do not have to have define it's value. 
+
+## Operators
+```javascript
+
+var now = 2016;
+var birthYear = now - 26;
+
+birthYear = now - 26 * 2;
+//2016 - 52
+//1964
+
+console.log(birthYear);
+
+var ageJohn = 30;
+var ageMark = 30;
+
+ageJohn = ageMark = (3 + 5) * 4 - 6;
+//ageJohn = ageMark = 26
+//ageJohn = 26
+
+ageJohn++;
+ageMark *= 2;
+ageMark = ageMark * 2;
+
+console.log(ageJohn);
+console.log(ageMark);
+```
