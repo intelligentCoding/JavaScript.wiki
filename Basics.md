@@ -177,3 +177,37 @@ if (john.indexOf('teacher') === -1) {
     console.log('John is NOT a teacher.');
 }
 ```
+## Objects
+```javascript
+var kashif = {
+    name: 'Kashif',
+    lastName: 'Mahmood',
+    yearOfBirth: 1990,
+    job: 'Programmer',
+    isMarried: true
+};
+
+console.log(john.lastName);
+console.log(john['lastName']);
+
+var xyz = 'job';
+console.log(john[xyz]);
+
+john.lastName = 'Miller';
+john['job'] = 'programmer';
+
+console.log(john);
+
+
+
+
+var jane = new Object();
+jane.name = 'Madiha';
+jane.lastName = 'Mahmood';
+jane['yearOfBirth'] = 1996;
+jane['job'] = 'teacher';
+jane['isMarried'] = true;
+
+console.log(jane);
+```
+
