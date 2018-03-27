@@ -210,4 +210,54 @@ jane['isMarried'] = true;
 
 console.log(jane);
 ```
+### Objects and Method
+```javascript
+var Kashif = {
+    name: 'Kashif',
+    lastName: 'Mahmood',
+    yearOfBirth: 1990,
+    job: 'Programmer',
+    isMarried: true,
+    family: ['Yasir', 'Kinza', 'Ayeza'],
+    calculateAge: function () {
+        return 2018 - this.yearOfBirth;
+    }
+};
 
+//console.log(Kashif.calculateAge(1970));
+console.log(Kashif.calculateAge());
+
+var age = Kashif.calculateAge();
+Kashif.age = Kashif;
+
+console.log(Kashif);
+
+
+
+//v2.0
+var madiha = {
+    name: 'Madiha',
+    lastName: 'Mahmood',
+    yearOfBirth: 1996,
+    job: 'teacher',
+    isMarried: false,
+    family: ['Ansa', 'sadeed', 'shehbaz'],
+    calculateAge: function () {
+        this.age = 2018 - this.yearOfBirth;
+    }
+};
+
+madiha.calculateAge();
+console.log(madiha);
+
+
+var parth = {
+    yearOfBirth: 1993,
+    calculateAge: function () {
+        this.age = 2018 - this.yearOfBirth;
+    }
+};
+
+parth.calculateAge();
+console.log(parth);
+```
