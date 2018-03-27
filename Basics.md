@@ -63,6 +63,8 @@ console.log(ageJohn);
 console.log(ageMark);
 ```
 ## IF/Else 
+When we use 
+if(23 == "23") JavaScript will covert the 23 on the left to a string as well. But if we do if(23 === "23") Javascript will actually check the type of variable or value on the both sides. 
 ```javascript
 var name = 'John';
 var age = 26;
