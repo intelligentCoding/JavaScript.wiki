@@ -21,3 +21,14 @@ var fullAge = true;
 console.log(fullAge);
 
 ```
+### Variable Mutation and Type Coercion
+```javascript
+var name = 'Kashif';
+var age = 33;
+//console.log(name + age);
+``` 
+JavaScript coverts data types on the go. For example in the above code when we print name and age, it will convert age as a string and print out will be "Kashif33".But if we do the following:
+```javascript
+console.log(age + age);
+```
+It will treat age as an integar and print out will be 66.
