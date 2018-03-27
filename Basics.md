@@ -95,3 +95,22 @@ if (23 === "23") {
 ## Boolean Logic Switch Statments
 ![](http://i68.tinypic.com/2582ueu.jpg)
 ![](http://i63.tinypic.com/72exx2.jpg)
+### Switch Statement
+```javascript
+var job = 'teacher';
+
+job = prompt('What does john do?');
+
+switch (job) {
+    case 'teacher':
+        console.log('John teaches kids.');
+        break;
+    case 'driver':
+        console.log('John drives a cab in Lisbon.');
+        break;
+    case 'cop':
+        console.log('John helps fight crime.');
+        break;
+    default:
+        console.log('John does something else.');
+```
