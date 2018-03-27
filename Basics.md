@@ -92,3 +92,5 @@ if (23 === "23") {
     console.log('Something to print...');
 }
 ```
+## Boolean Logic Switch Statments
+![](http://i68.tinypic.com/2582ueu.jpg)
