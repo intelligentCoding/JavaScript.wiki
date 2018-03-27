@@ -36,6 +36,21 @@ It will treat age as an integar and print out will be 66.
 In JavaScript we can make two or more variables at a time and we do not have to have define it's value. 
 
 ## Operators
+In JavaScript we have operator precedence 
+```javascript
+console.log(3 + 4 * 5); // 3 + 20
+// expected output: 23
+
+console.log(4 * 3 ** 2); // 4 * 9
+// expected output: 36
+
+var a;
+var b;
+
+console.log(a = b = 5);
+// expected output: 5;
+```
+For more details on Precedence go to [this link](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Operator_Precedence)
 ```javascript
 
 var now = 2016;
