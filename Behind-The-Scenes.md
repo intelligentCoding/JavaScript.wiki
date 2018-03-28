@@ -45,3 +45,38 @@ Hello!,Hi,Hey!
 
 ### Execution Stack vs Scope Chain
 ![](http://i68.tinypic.com/2ql77t5.jpg)
+**Execution Stack doesn't determines the scope of variables it is actually the order functions are written in.**
+### "this" Keyword:
+* In a regular function the this keyword points at the global object, (the window object, in the browser).
+* Method Call: The this variable points to the object that is calling the method.
+### "this" keyword in practice:
+```javascript
+var kashif = {
+    name: 'Kashif',
+    yearOfBirth: 1985,
+    calculateAge: function() {
+        console.log(this);
+        console.log(2018 - this.yearOfBirth);
+        
+        function innerFunction() {
+            //This will actually call kashif object. 
+            console.log(this);
+        }
+        innerFunction();
+    }
+}
+```
+**Here is something interesting**
+```javascript
+kashif.calculateAge();
+
+var mike = {
+    name: 'Mike',
+    yearOfBirth: 1984
+};
+
+
+mike.calculateAge = kashif.calculateAge;
+mike.calculateAge();
+```
+when we call the mike calculateAge function by Kashif calculateAge function, the "this" key word actually refferst to mike object not Kashif object. 
