@@ -17,4 +17,10 @@ We can associate Execution Context with an object. An object has three propertie
 3. "This" Variable. 
 How this **Executed Context is actually created. 
 ![](http://i68.tinypic.com/21deo0z.jpg)
+### Variable Object (VO):
 ![](http://i66.tinypic.com/2u630af.jpg)
+### Scoping:
+* Scoping answers the question "Where can we access a certain variable. 
+* **Each new function creates a scope:** The space/environment, in which the variables it defines accessible. 
+* **Lexical Scoping:** a function that is lexically within another function gets access to the scope of the outer function. 
+![](http://i63.tinypic.com/1912k1.jpg)
