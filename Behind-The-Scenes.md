@@ -24,7 +24,7 @@ How this **Executed Context is actually created.
 * **Each new function creates a scope:** The space/environment, in which the variables it defines accessible. 
 * **Lexical Scoping:** a function that is lexically within another function gets access to the scope of the outer function. 
 ![](http://i63.tinypic.com/1912k1.jpg)
-**How this is gonna work**
+**How this is gonna work?**
 ```javascript
 var a = 'Hello!';
 first();
@@ -39,6 +39,9 @@ function first() {
     }
 }
 ```
+
 **Solution**
 Hello!,Hi,Hey!
 
+### Execution Stack vs Scope Chain
+![](http://i68.tinypic.com/2ql77t5.jpg)
