@@ -8,5 +8,12 @@ First thing that happens inside the engine is that our code is parse by a **pars
 * Associated with the **Global Object**
 * In the browser, that's the window object. 
 ![](http://i68.tinypic.com/x5e15w.jpg)
-
-
+### The Execution Context in Detail:
+We can associate Execution Context with an object. An object has three properties. 
+1. Variable Object (VO):
+* * That contains functions arguments, inner variable declaration as well as function declaration. 
+2. Scope Chain:
+* *  Which contains current variable objects and variable objects of all it's parent. 
+3. "This" Variable. 
+How this **Executed Context is actually created. 
+![](http://i68.tinypic.com/21deo0z.jpg)
