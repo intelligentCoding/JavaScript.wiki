@@ -17,3 +17,4 @@ We can associate Execution Context with an object. An object has three propertie
 3. "This" Variable. 
 How this **Executed Context is actually created. 
 ![](http://i68.tinypic.com/21deo0z.jpg)
+![](http://i66.tinypic.com/2u630af.jpg)
