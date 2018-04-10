@@ -41,3 +41,10 @@ var kashif = new Person ('Kashif', 1985, 'Programmer');
 kashif.calculateAge();
 ```
 **Only Issue with this code would be that if we have, let's say, 1 million Persons, all of them will have the copy of calculateAge function. We don't ant to do that. What we can do is the following by using JavaScript Inheritance.**
+```JavaScript
+Person.prototype.calculateAge = 
+    function(){
+        console.log(2018 - this.yearOfBirth);
+    };
+
+```
