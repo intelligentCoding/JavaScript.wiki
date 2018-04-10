@@ -27,4 +27,16 @@ JavaScript is prototype based language, which means inheritance works by using s
 * When a certain method (or propert) is called, the search starts in the object itself, and if it cannot be found, the search moves on to the object's prototype. 
 **This continues until the method is found: prototype chain.**
 ![](http://i65.tinypic.com/amywbd.jpg)
+```JavaScript
+var Person = function(name, yearOfBirth, job){
+    this.name = name;
+    this.yearOfBirth = yearOfBirth;
+    this.job = job;
+    this.calculateAge = function(){
+        console.log(2018 - this.yearOfBirth);
+    }
+}
 
+var kashif = new Person ('Kashif', 1985, 'Programmer');
+kashif.calculateAge();
+```
