@@ -16,3 +16,15 @@ In Javascript we have two types of values: primitives and objects.
 * Used to store data, structure applications into modules and keeping code clean. 
 ## Constructors and Instances in JavaScript
 ![](http://i65.tinypic.com/2cxaweo.jpg)
+## Inheritance 
+Inheritance in general is when one object is based on another object. It's when object get access to another object's properties. 
+![](http://i65.tinypic.com/2mxmse9.jpg)
+## Prototype:
+JavaScript is prototype based language, which means inheritance works by using something called prototype. That means each and every javaScript object has a prototype property that make inheritance possible. 
+* Every JavaScript object has a **Prototype Property**, which makes inheritance possible in JavaScript.
+* Prototype property of an object is here we put methods and properties that we want other objects to inherit;
+* That constructor's prototype property is **NOT** the prototype of constructor itself, it's prototype of **ALL** instances that are created through it.
+* When a certain method (or propert) is called, the search starts in the object itself, and if it cannot be found, the search moves on to the object's prototype. 
+**This continues until the method is found: prototype chain.**
+![](http://i65.tinypic.com/amywbd.jpg)
+
