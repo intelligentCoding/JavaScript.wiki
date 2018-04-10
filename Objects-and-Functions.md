@@ -48,3 +48,23 @@ Person.prototype.calculateAge =
     };
 
 ```
+##Creating Objects (Object.create):
+One of the biggest benefit of **Object.create()** that it allows to implement a very complex structure in a easier way than function constructor. That is because it allows us to directly specify which object should be a prototype. 
+```JavaScript
+var personProto = {
+    calculateAge: function() {
+        console.log(2016 - this.yearOfBirth);
+    }
+};
+
+var kashif = Object.create(personProto);
+john.name = 'kashif';
+john.yearOfBirth = 1985;
+john.job = 'Programmar';
+
+var madiha = Object.create(personProto, {
+    name: { value: 'madiha' },
+    yearOfBirth: { value: 1996 },
+    job: { value: 'House Wife' }
+});
+```
