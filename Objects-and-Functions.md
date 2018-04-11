@@ -68,3 +68,24 @@ var madiha = Object.create(personProto, {
     job: { value: 'House Wife' }
 });
 ```
+## Primitives vs Objects
+```JavaScript
+var a = 23;
+var b = a;
+a = 46;
+console.log(a);
+console.log(b);
+```
+In this code the value of a will be 46 because we changed it later but the value of b will still be 23.
+**Let's see how it works for the objects**
+```JavaScript
+var obj1 = {
+    name: 'kashif',
+    age: 33
+};
+var obj2 = obj1;
+obj1.age = 18;
+console.log(obj1.age);
+console.log(obj2.age);
+```
+We will see that after changing the age of obj1, the age of obj2 will be changed as well. That is the difference between primitives and objects. 
