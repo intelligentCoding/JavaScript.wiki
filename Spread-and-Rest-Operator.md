@@ -28,3 +28,17 @@ const newNumbers = [...numbers, 5,6];
 
 console.log(newNumbers) //[1, 2, 3, 4, 5, 6]
 ```
+```javascript
+const person = {
+  name: 'max'
+}
+
+
+const newPerson = {
+  ...person,
+  age: 28
+}
+
+console.log(newPerson);
+
+```
