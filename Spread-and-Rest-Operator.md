@@ -20,7 +20,7 @@ newObject would then be
 . age: 28
 . }
 ```
-
+The spread operator is extremely useful for cloning arrays and objects. Since both are reference types (and not primitives), copying them safely (i.e. preventing future mutation of the copied original) can be tricky. With the spread operator you have an easy way of creating a (shallow!) clone of the object or array
 
 ```javascript
 const numbers = [1,2,3,4];
