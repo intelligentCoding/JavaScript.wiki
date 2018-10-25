@@ -19,7 +19,7 @@ newObject would then be
 . name: 'Max',
 . age: 28
 . }
-
+```
 
 
 ```javascript
